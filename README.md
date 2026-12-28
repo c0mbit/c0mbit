@@ -23,5 +23,5 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=rust,java,spring,py,fastapi,cpp,php,laravel,ts,js,react,nodejs,cs,unity,arduino,postgres,mysql,sqlite,docker,linux,git,idea,vscode&perline=12&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust,py,java,cs,ts,unity,postgres,docker,linux,git&perline=10&theme=dark" />
 </div>
