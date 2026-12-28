@@ -18,7 +18,7 @@
 | **[ruxel-studio](https://github.com/c0mbit/ruxel-studio)** | `Rust` `AST` `Iced` `egui` | Open-source visual GUI builder & AST patcher for Rust frameworks |
 | **[token_calculate](https://github.com/c0mbit/token_calculate)** | `Python` `FastAPI` `SSE` | Local FinOps proxy for LLM agents with dry-run cost estimation & compression |
 | **Talk2Escape** | `Unity` `C#` `Arduino` `WebSockets` | Collaborative VR escape room integrated with physical IoT hardware modules |
-| **FrazlRu** | `Web` `PostgreSQL` `Render` | Daily phrase-guessing browser game with custom avatars & validation |
+| **[FrazlRu](https://github.com/c0mbit/phrazle-ru)** | `Web` `PostgreSQL` `Render` | Daily phrase-guessing browser game with custom avatars & validation |
 
 ### Tech Stack
 
